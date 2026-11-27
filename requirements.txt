@@ -13,3 +13,4 @@ MarkupSafe==3.0.4
 requests==2.34.2
 urllib3==2.8.0
 Werkzeug==3.1.9
+google-genai==2.33.0
