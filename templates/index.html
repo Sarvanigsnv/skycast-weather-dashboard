@@ -80,6 +80,77 @@
       <footer class="dashboard-footer"><span>Weather data by OpenWeather</span></footer>
     </section>
 
+<section class="ai-section glass-card" id="aiAssistant">
+
+  <div class="section-heading">
+    <div>
+      <p class="card-kicker">WEATHER, EXPLAINED</p>
+      <h3>Ask SkyCast AI</h3>
+    </div>
+    <span class="ai-status">
+      <span class="ai-status-dot"></span>
+      AI Assistant
+    </span>
+  </div>
+
+  <p class="ai-intro">
+    Have a question about the weather in
+    <strong id="aiCityName">your location</strong>?
+    I'm here to help.
+  </p>
+
+  <div class="ai-suggestions" id="aiSuggestions">
+    <button type="button" data-question="Should I carry an umbrella today?">
+      Do I need an umbrella?
+    </button>
+    <button type="button" data-question="Explain today's weather in simple terms.">
+      Explain today's weather
+    </button>
+    <button type="button" data-question="What should I expect in the next few hours?">
+      Next few hours
+    </button>
+  </div>
+
+  <div class="ai-chat" id="aiChat"
+       role="log" aria-live="polite"
+       aria-label="SkyCast AI conversation">
+
+    <div class="ai-message ai-message-assistant">
+      <span class="ai-avatar">✦</span>
+      <p>
+        Hi! I'm SkyCast AI. Ask me anything about the
+        current weather or forecast displayed above.
+      </p>
+    </div>
+
+  </div>
+
+  <form class="ai-form" id="aiForm">
+    <label class="sr-only" for="aiInput">
+      Ask SkyCast AI a question
+    </label>
+
+    <input
+      id="aiInput"
+      type="text"
+      placeholder="Ask about the weather..."
+      maxlength="500"
+      autocomplete="off"
+      required
+    >
+
+    <button type="submit" id="aiSend">
+      Send <span>↗</span>
+    </button>
+  </form>
+
+  <p class="ai-disclaimer">
+    Responses are based on the weather data currently displayed.
+  </p>
+
+</section>
+
+
     <section id="emptyState" class="empty-state">
       <div class="empty-orbit"><span>☁️</span><i></i></div>
       <h2>Ready when you are.</h2>
@@ -91,5 +162,6 @@
   </main>
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="{{ url_for('static', filename='js/app.js') }}" defer></script>
+  <script src="{{ url_for('static', filename='js/ai-assistant.js') }}" defer></script>
 </body>
 </html>
