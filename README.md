@@ -132,3 +132,10 @@ Deployment configuration uses environment variables for API credentials rather t
 
 - [GitHub](https://github.com/Sarvanigsnv)
 
+## Application Screenshots
+
+![SkyCast Dashboard](screenshots/Dashboard.png)
+
+![Weather Forecast](screenshots/forecast.png)
+
+![SkyCast AI Assistant](screenshots/Ai-assistant.png)
